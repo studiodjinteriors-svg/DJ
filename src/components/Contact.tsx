@@ -32,6 +32,9 @@ export default function Contact() {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
             Get In Touch
           </h2>
+          <p className="text-xl text-gray-600 mb-2">
+            Please call us anytime
+          </p>
           <p className="text-xl text-gray-600">
             Let's discuss your interior design project
           </p>
